@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="icon" type="img/png" href="https://www.vhv.rs/dpng/d/508-5086844_portfolio-icon-design-icon-applewar-hd-png-download.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Bitcount:wght@100..900&family=Luckiest+Guy&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="STYLE.CSS">
+    <style>
+       
+        *{
+            margin: 0;
+            padding: 0;
+            
+        }
+        body{
+            background-image: url("https://static.vecteezy.com/system/resources/previews/007/278/150/non_2x/dark-background-abstract-with-light-effect-vector.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+    
+            background-attachment: scroll;
+            font-family: "Pacifico" ,serif;
+           
+          
+            
+        }
+       
+        .heading{
+            display: flex;
+            justify-content: space-between;
+            background-color:rgb(58, 214, 58);
+            border: 2px solid greenyellow;
+            border-radius: 4px;
+            box-shadow: inset 5px 5px 10px rgb(81, 131, 6);
+        }
+         h1{
+            font-size:25px ;
+             margin: 10px;
+             margin-top: 20px;
+             letter-spacing: 2px;
+             font-weight: 700;
+             font-family: Verdana, Geneva, Tahoma, sans-serif;
+             text-shadow: 5px 5px 10px rgb(102, 68, 102);
+             
+             
+         }
+        
+        
+        
+      
+        
+      
+        aside >img{
+            width: 50%;
+            position: relative;
+            left: 40%;
+            margin-top: 20px;
+            border-radius: 50%;
+            border: 1px solid rgb(57, 54, 54);
+            box-shadow: inset 7px 5px 7px rgb(163, 136, 66);
+            
+
+        }
+        aside img:hover{
+            transform: scale(1.2);
+        }
+        .body{
+            display:flex;
+            justify-content: space-around;
+           
+            
+            
+            
+        }
+        main .greet{
+            font-size: 40px;
+            color: #c51986;
+            margin: 20px;
+            font-weight: 900;
+            font-family: monospace;
+         
+        
+        }
+       
+        
+      
+       
+        
+        
+         .message{
+             position: relative;
+             margin-left: 30px;
+             color:rgb(196, 185, 24);
+             background-color: rgb(9, 88, 62);
+             padding: 20px;
+             border-radius: 5px;
+             width: 50%;
+             box-shadow: inset 5px 10px 20px rgba(223, 201, 77,0.7);
+             font-size: 20px;
+             font-family:"luckiest Guy",cursive ;
+             letter-spacing: 2px;
+             height: 200px;
+            
+            
+           
+            
+         
+
+
+        }
+       
+        
+        main  .intro{
+            color:rgb(205, 35, 35) ;
+            font-size: 25px;
+            margin: 30px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            font-style: italic;
+
+            
+        }
+        .intro::first-line{
+            font-size: 30px;
+            color: rgb(119, 108, 4);
+            margin-left: 30px;
+            font-weight: 800;
+            font-family: cursive;
+            
+        }
+        
+     
+        .ball{
+            width: 50%;
+            height: 50%;
+            background-color: deeppink;
+            border-radius: 50%;
+            animation-iteration-count: infinite;
+            animation-name: bounce;
+            animation-duration: 1s;
+            animation-direction: alternate;
+        }
+        @media (max-width:768px){
+            .body{
+                display:block;
+            }
+           
+            .heading{
+                display: block;
+                max-width:100%;
+            }
+            .heading img{
+                width: 100%;
+            }
+            nav a{
+              font-size: 15px;
+            }
+            .message{
+                height: fit-content;
+                width: fit-content;
+                margin-left: 2px;
+            }
+            footer{
+                font-size: 15px;
+            }
+        }
+        
+    
+        
+        
+        
+       
+       
+        
+    </style>
+</head>
+<body>
+
+
+    
+      <div class="heading">
+         <img src="https://chiphouston.com/wp-content/uploads/2015/10/images.jpeg" alt="My portfolio"> 
+         <h1>A FULLY RESPONSIVE WEBSITE USING HTML & CSS.</h1>
+      </div>
+      
+  
+    <nav>
+       <ul>
+         <li><a href="#">HOME</a></li>
+         <li><a href="about.html" target="_blank">ABOUT</a></li>
+         <li><a href="contact.html" target="_blank">CONTACT</a></li>
+       </ul>
+     
+    </nav>
+    
+
+        <div class="body">
+          <main>
+            
+            <span class="greet" >Hello Everyone!👋 </span>
+            <br/>;
+           <p class="intro"> I'm Ngangbam Indira Devi.
+            <br/>
+            <br/>
+            I'm a HTML & CSS developer with a passion for crafting clean, speacializing in the creation and stying of web contents. </p>
+            
+            </main>
+             <aside>
+               <img src="./Folder/My photo.jpg " alt="My photo">
+            </aside>
+       
+        </div>
+    
+            <p class="message"> <strong>Welcome to my HTML and CSS portfolio project.My portfolio is just a simple representation of all my knowledge that i've learned till now.
+            <br/>
+            This portfolio projects show my proficiency in front-end web development.</strong>
+            </p>
+            <div class="ball"></div>
+           
+        
+           
+        <br/>
+         <footer>©️myportfolioproject
+         <img src="https://www.yalco.kr/images/lectures/html-css/main.png"     alt="logo"   style="width: 20%; height: 50px;"> </footer>
+
+    
+</body>
+</html>

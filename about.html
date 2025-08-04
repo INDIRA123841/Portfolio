@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <link rel="icon" type="img/png" href="https://www.vhv.rs/dpng/d/508-5086844_portfolio-icon-design-icon-applewar-hd-png-download.png">
+    <style>
+        body{
+            max-width: 100%;
+            background-image: url("https://t4.ftcdn.net/jpg/02/10/45/95/360_F_210459536_XmLDEcKq2DpeNLVmheuWeu9NM9aGKnih.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+       
+        table{
+            border-collapse:collapse;
+            border: 2px solid black;
+            width: 90%;
+            margin: 5px;
+           
+        
+        }
+        th,td{
+            border: 2px solid black;
+            padding: 5px;
+           
+        }
+        .gallery{
+            display: grid;
+            gap:15px;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            margin: 10px 20px;
+            border: 3px double brown;
+        }
+        .gallery img{
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            
+            
+        }
+        img:hover{
+            transform: scale(1.1);
+        }
+        h1{
+            color:hsl(0, 76%, 25%);
+            font-size: 30px;
+            font-style: oblique;
+            margin-top: 40px;
+            text-align: center;
+        }
+        dl{
+            background-color: rgb(203, 165, 118);
+            padding: 6px;
+            box-shadow: inset 5px 10px 20px rgb(140, 99, 49);
+            border-radius: 6px;
+        }
+        dt{
+            font-size: 20px;
+            color: rgb(7, 7, 63);
+            text-decoration: underline;
+            
+        }
+        dd{
+            font-size: 18px;
+            color: rgb(58, 36, 48);
+            margin: 10px;
+        }
+        nav{
+            position:sticky;
+            left: 0px;
+            top: 10px;
+        }
+        .active a{
+            background-color: rgb(33, 140, 33);
+            color: rgb(43, 40, 40);
+            padding: 7px;
+            border-radius: 4px;
+        }
+        th{
+            background-color: rgb(155, 139, 127);
+        }
+        @media (max-width:768px){
+            
+           nav a {
+            font-size:15px;
+            
+            
+           }
+           ul{
+            flex-direction: column;
+            gap: 20px;
+            
+           }
+            th,td{
+            font-size:2vw;
+            
+            overflow-x: auto;
+           
+           }
+           
+               
+            
+            .hero-image img{
+                width: 70%;
+            }
+            .gallery img {
+               max-width:50%;
+               max-height: 200px;
+               
+              
+            }
+            h1,h2{
+            font-size: 10vw;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-image">
+        <img src="https://www.webdesign.org/img_articles/4358/about_logo400w.gif" alt="about-logo">
+    </div>
+    <nav>
+        <ul>
+         <li><a href="index.html" target="_blank">HOME</a></li>
+         <li class="active"><a href="#">ABOUT</a></li>
+         <li><a href="contact.html">CONTACT</a></li>
+       </ul>
+    </nav>
+    <section>
+        <h1 style="text-align: center; margin:  auto; font-family: Arial, Helvetica, sans-serif; color: rgb(160, 122, 28);">MY HOBBIES</h1>
+
+      
+       <dl>
+        <dt>CODING AND WEB DESIGN</dt>
+        <dd>Coding is a creative and enjoyable hobby.It ignites a great sense of curiosity within me and make me interesting.</dd>
+
+        <dt>LISTENING MUSIC  <span class="material-icons">music_note</span>  </dt>
+        <dd>Listening to music keep me happy and enjoyable.It reduce stree and give mood enhancement.I listen music every single day. </dd>
+
+        <dt>CRAFTING</dt>
+        <dd>Crafting is one of the creative hobby.Paper crafting is my favourite. I made flower,decorations and many others with paper.</dd>
+
+        <dt>SINGING  <span class="material-icons">mic</span>  </dt>
+        <dd>Singing is my favourite hobby.My voice is not good but i still like to sing.It feel relax,reduce stress and joyfull. </dd>
+       </dl>
+    </section>
+       <br/>
+       <hr/>
+       <h1>MY WEEKLY SCHEDULE</h1>
+       <table>
+        <thead>
+            <tr>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>thur</th>
+            <th>Fri</th>
+            <th>Sat</th>
+            <th>Sun</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Wake up at 5:00 am </td>
+                <td>Wake up at 500 am</td>
+                <td>Wake up at 5:00 am</td>
+                <td>Wake up at 5:00 am</td>
+                <td>Wake up at 5:00 am</td>
+                <td>Wake up at 7:00 am</td>
+                <td>Wake up at 7:00 am</td>
+            </tr>
+             <tr>
+                
+                 
+                 <td>Taking Breakfast</td>
+                 <td>Taking Breakfast</td>
+                 <td>Taking Breakfast</td>
+                 <td>Taking Breakfast</td>     
+                 <td>Taking Breakfast</td>
+                 <td>Taking Breakfast</td>
+                 <td>Taking Breakfast</td>
+            </tr> 
+            
+            
+            <tr>
+                
+                <td>Start studying upto 9:30am</td>
+                <td>Start studying upto 9:30am</td>
+                <td>Start studying upto 9:30am</td>
+                <td>Start studying upto 9:30am</td>
+                <td>Start studying upto 9:30am</td>
+                <td>Start studying upto 10:00 am</td>
+                <td>Start studying upto 10:00 am</td>
+            </tr>   
+             <tr>
+                
+                 
+                 <td>Bathing,cookin meal and ready for computer class.</td>
+                <td>Bathing,cookin meal and ready for computer class.</td>
+                <td>Bathing,cookin meal and ready for computer class.</td>
+                <td>Bathing,cookin meal and ready for computer class.</td>
+                <td>Bathing,cookin meal and ready for computer class.</td>
+                <td>Bathing,washing my clothes,cleaning house ,cooking and taking meal.</td>
+                <td>Bathing,washing my clothes,cleaning house ,cooking and taking meal.</td>
+            </tr>
+            <tr>
+                <td>Back home at 3:30 pm,getting rest,praying to God and Taking tea.</td>
+                <td>Back home at 3:30 pm,getting rest,praying to God and Taking tea.</td>
+                <td>Back home at 3:30 pm,getting rest,praying to God and Taking tea.</td>
+                <td>Back home at 3:30 pm,getting rest,praying to God and Taking tea.</td>
+                <td>Back home at 3:30 pm,getting rest,praying to God and Taking tea.</td>
+                <td>Getting rest and Start coding my project.</td>
+                <td>Getting rest and Start coding my project.</td>
+            </tr>
+            <tr>
+                <td>At 6:00 pm,ready to join the online class,taking dinner after class and continue my work(coding). </td>
+                <td>At 6:00 pm,ready to join the online class,taking dinner after class and continue my work(coding).</td>
+                <td>At 6:00 pm,ready to join the online class,taking dinner after class and continue my work(coding).</td>
+                <td>At 6:00 pm,ready to join the online class,taking dinner after class and continue my work(coding).</td>
+                <td>At 6:00 pm,ready to join the online class,taking dinner after class and continue my work(coding). </td>
+                <td>Taking tea,praying God,continue coding,taking meal and sleep at around 12:20pm</td>
+                <td>Taking tea,praying God,continue coding,taking meal and sleep at around 12:20pm</td>
+            </tr>
+        
+                   
+                   
+                 
+           
+
+         
+        </tbody>
+       </table>
+       <br/>
+       <br/>
+       <hr/>
+       
+
+    <h1 style="text-align: center; color: rgb(199, 239, 160); font-size: 30px; margin-top: 30px; background-color: rgb(108, 108, 190);padding: 5px;width: 50%;border-radius: 8px;">My Simple Gallery</h1>
+    <div class="gallery">    
+    <img src="https://media.istockphoto.com/id/992637094/photo/british-short-hair-cat-and-golden-retriever.jpg?s=612x612&w=0&k=20&c=MPxqqfyY1mhqlrqD9xCC3NA14qSR0DfZnD5SVJxs2Ik=" alt="image-1"/>
+
+    <img src="https://i.pinimg.com/736x/00/e3/ef/00e3ef3b309ca5bd6280aa9f3eeb3e97.jpg" alt="image-2"/>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7YVR1VGzWKTbqIQggnUHktNYNLuvhTWlRbHQdWuApt5g5fh7XVdIJLobykuboj46pNMk&usqp=CAU" alt="image-3"/>
+    <img src="https://i.pinimg.com/originals/3e/79/aa/3e79aa73b98bf0d8d23de789b0113e5d.jpg" alt="image-4"/>
+    <img src="https://images.unsplash.com/photo-1603477849227-705c424d1d80?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dHJvcGljYWwlMjBiZWFjaHxlbnwwfHwwfHx8MA%3D%3D" alt="image-5"/>
+    <img src="https://thumbs.dreamstime.com/b/sunrise-over-beach-cancun-beautiful-mexico-40065727.jpg" alt="image-6"/>
+    <img src="https://media.istockphoto.com/id/1550071750/photo/green-tea-tree-leaves-camellia-sinensis-in-organic-farm-sunlight-fresh-young-tender-bud.jpg?s=612x612&w=0&k=20&c=RC_xD5DY5qPH_hpqeOY1g1pM6bJgGJSssWYjVIvvoLw=" alt="image-7"/>
+    <img src="https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/63d600e633cd70001ddc3cb6.jpg" alt="image-8"/>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUPIfiGgUML8G3ZqsNLHfaCnZK3I5g4tJabQ&s" alt="nature" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7_cYVujq0sy68NxS4fCM2og0_LsZf74Wgtg&s" alt="A butterfly">
+    </div>
+    
+    <br/>
+    <button style="width: 50%;padding: 7px;background-color: cadetblue;margin: 10px auto;border-radius: 6px; border: 5px dashed yellowgreen; margin-left: 25%;"><a href="./Folder/animation.html" target="_blank" style="font-size: 20px;">CLICK AND VIEW MY SIMPLE ANIMATION.</a></button>
+   <footer>©️myportfolioproject
+   <img src="https://www.yalco.kr/images/lectures/html-css/main.png"alt="logo" style="width: 20%; height: 50px;"> </footer>
+
+      
+    </section>
+</body>
+</html>
